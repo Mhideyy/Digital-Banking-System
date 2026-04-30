@@ -1,0 +1,22 @@
+node_modules/
+
+.env
+
+logs/
+*.log
+npm-debug.log*
+
+pids/
+*.pid
+*.seed
+
+
+coverage/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+
+dist/
+build/
